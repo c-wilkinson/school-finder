@@ -1,6 +1,6 @@
 {
   "coverage": "England",
-  "dataset_version": "gias-2026-11-29__onspd-2026-08",
+  "dataset_version": "gias-2026-11-30__onspd-2026-08",
   "files": {
     "benchmark_history.parquet": {
       "bytes": 429121,
@@ -100,7 +100,7 @@
       "sha256": "f0a8291be2ce313a08e57263bd223aec83d4dc362afbcab57ca446a0db2170bb"
     },
     "history.parquet": {
-      "bytes": 24624230,
+      "bytes": 24630486,
       "columns": [
         "urn",
         "domain",
@@ -112,8 +112,8 @@
         "source_kind",
         "source_link_depth"
       ],
-      "rows": 8084383,
-      "sha256": "a39d1c2fd11c6d59c6687b347260d40c56cad0b2638ecec8e7cb43c03a45dbb5"
+      "rows": 8074525,
+      "sha256": "fcb58af5f87eb19b2b4dd88b4a58cf15f9780eb59b56f2a1adb6e0d61208e3f4"
     },
     "postcodes.parquet": {
       "bytes": 63252765,
@@ -134,7 +134,7 @@
       "sha256": "a2fdc3559da5b49464b6f84c02158d241dd9592561931e62adc81cd012539aee"
     },
     "schools.parquet": {
-      "bytes": 5285714,
+      "bytes": 5287288,
       "columns": [
         "urn",
         "school_name",
@@ -289,8 +289,8 @@
         "pastoral_source",
         "pastoral_source_url"
       ],
-      "rows": 26474,
-      "sha256": "bce11d6983eaf9cbb26fcbd026105c7c28f40d75d2d002db9e46190e574fbdf2"
+      "rows": 26448,
+      "sha256": "6250fe884d94b16141f17a16c7af11223dad106eb4acaec6faaf27e86b1468b0"
     },
     "subjects.parquet": {
       "bytes": 1037294,
@@ -314,7 +314,7 @@
       "sha256": "e74d0435fa84e793675db7528586246d3b99c323d106e104108639d410a6cf15"
     }
   },
-  "generated_at": "2026-11-29T13:25:45.827209Z",
+  "generated_at": "2026-11-30T08:20:53.169329Z",
   "schema_version": 9,
   "sources": {
     "attendance_benchmarks": {
@@ -353,14 +353,14 @@
       "release_label": "EES dataset 7be58881-d49f-4e3b-b2b6-0877a1a0fe6e (latest)"
     },
     "gias": {
-      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/edubasealldata20261129.csv",
+      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/edubasealldata20261130.csv",
       "name": "Get Information About Schools",
-      "source_date": "2026-11-29"
+      "source_date": "2026-11-30"
     },
     "gias_links": {
-      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/links_edubasealldata20261129.csv",
+      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/links_edubasealldata20261130.csv",
       "name": "Get Information About Schools establishment links",
-      "source_date": "2026-11-29"
+      "source_date": "2026-11-30"
     },
     "ks4_benchmarks": {
       "download_url": "https://api.education.gov.uk/statistics/v1/data-sets/19e39901-560d-f972-b6f3-dd085539c095/csv",
