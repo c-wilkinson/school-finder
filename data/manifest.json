@@ -1,6 +1,6 @@
 {
   "coverage": "England",
-  "dataset_version": "gias-2026-11-30__onspd-2026-08",
+  "dataset_version": "gias-2026-11-30__onspd-2026-11",
   "files": {
     "benchmark_history.parquet": {
       "bytes": 429121,
@@ -116,7 +116,7 @@
       "sha256": "fcb58af5f87eb19b2b4dd88b4a58cf15f9780eb59b56f2a1adb6e0d61208e3f4"
     },
     "postcodes.parquet": {
-      "bytes": 63252765,
+      "bytes": 63359817,
       "columns": [
         "postcode",
         "postcode_key",
@@ -130,8 +130,8 @@
         "termination_date",
         "source_release"
       ],
-      "rows": 2272272,
-      "sha256": "a2fdc3559da5b49464b6f84c02158d241dd9592561931e62adc81cd012539aee"
+      "rows": 2274657,
+      "sha256": "2a3b291bcf9be214b2b31e07f293923317168a784fd50cf7360ebdda82d49aa5"
     },
     "schools.parquet": {
       "bytes": 5287288,
@@ -314,7 +314,7 @@
       "sha256": "e74d0435fa84e793675db7528586246d3b99c323d106e104108639d410a6cf15"
     }
   },
-  "generated_at": "2026-11-30T08:20:53.169329Z",
+  "generated_at": "2026-12-01T01:59:24.677739Z",
   "schema_version": 9,
   "sources": {
     "attendance_benchmarks": {
@@ -393,14 +393,14 @@
       "release_label": "Management information - state-funded schools - latest inspections as at 31 October 2025"
     },
     "onspd": {
-      "arcgis_item_id": "9e5a92a3cfb14dc7ad43d6ea7a7b8c7f",
+      "arcgis_item_id": "c30935856807445cb57da840abf54b29",
       "coverage": "Current and terminated postcodes in England",
-      "download_url": "https://www.arcgis.com/sharing/rest/content/items/9e5a92a3cfb14dc7ad43d6ea7a7b8c7f/data",
-      "item_url": "https://www.arcgis.com/sharing/rest/content/items/9e5a92a3cfb14dc7ad43d6ea7a7b8c7f",
-      "modified_at": "2026-09-07T10:09:27Z",
+      "download_url": "https://www.arcgis.com/sharing/rest/content/items/c30935856807445cb57da840abf54b29/data",
+      "item_url": "https://www.arcgis.com/sharing/rest/content/items/c30935856807445cb57da840abf54b29",
+      "modified_at": "2026-11-30T12:11:37Z",
       "name": "ONS Postcode Directory",
-      "release_date": "2026-08-01",
-      "title": "ONS Postcode Directory (August 2026)"
+      "release_date": "2026-11-01",
+      "title": "ONS Postcode Directory (November 2026)"
     },
     "parent_view_school": {
       "download_url": "https://assets.publishing.service.gov.uk/media/6a2a8c0415f2a70fac7e5d74/Parent_View_Management_Information_as_at_6_April_2026.ods",
