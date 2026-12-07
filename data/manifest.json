@@ -1,6 +1,6 @@
 {
   "coverage": "England",
-  "dataset_version": "gias-2026-12-06__onspd-2026-11",
+  "dataset_version": "gias-2026-12-07__onspd-2026-11",
   "files": {
     "benchmark_history.parquet": {
       "bytes": 429121,
@@ -134,7 +134,7 @@
       "sha256": "2a3b291bcf9be214b2b31e07f293923317168a784fd50cf7360ebdda82d49aa5"
     },
     "schools.parquet": {
-      "bytes": 5289866,
+      "bytes": 5289902,
       "columns": [
         "urn",
         "school_name",
@@ -290,7 +290,7 @@
         "pastoral_source_url"
       ],
       "rows": 26476,
-      "sha256": "b95596a5c4bb0af9b3533b04ce460e660059b4d0510bd1f00c349ba025d67b52"
+      "sha256": "c42ae7c0a1d769e6c51ca9205557a3b27e732301bd213d228e242a13ab5e5823"
     },
     "subjects.parquet": {
       "bytes": 1037294,
@@ -314,7 +314,7 @@
       "sha256": "e74d0435fa84e793675db7528586246d3b99c323d106e104108639d410a6cf15"
     }
   },
-  "generated_at": "2026-12-06T13:30:34.765275Z",
+  "generated_at": "2026-12-07T08:06:18.768731Z",
   "schema_version": 9,
   "sources": {
     "attendance_benchmarks": {
@@ -353,14 +353,14 @@
       "release_label": "EES dataset 7be58881-d49f-4e3b-b2b6-0877a1a0fe6e (latest)"
     },
     "gias": {
-      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/edubasealldata20261206.csv",
+      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/edubasealldata20261207.csv",
       "name": "Get Information About Schools",
-      "source_date": "2026-12-06"
+      "source_date": "2026-12-07"
     },
     "gias_links": {
-      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/links_edubasealldata20261206.csv",
+      "download_url": "https://ea-edubase-api-prod.azurewebsites.net/edubase/downloads/public/links_edubasealldata20261207.csv",
       "name": "Get Information About Schools establishment links",
-      "source_date": "2026-12-06"
+      "source_date": "2026-12-07"
     },
     "ks4_benchmarks": {
       "download_url": "https://api.education.gov.uk/statistics/v1/data-sets/19e39901-560d-f972-b6f3-dd085539c095/csv",
